@@ -4,10 +4,17 @@
     <title>Golang Cloud Backend Hub</title>
     <link>https://jibranpcccc.github.io/golang-backend-cloud-hub/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 06:54:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:54:23 GMT</lastBuildDate>
     <atom:link href="https://jibranpcccc.github.io/golang-backend-cloud-hub/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                                    <item>
+      <title>📅 Today's Fresh Pick: r/webdev Builders Hub (Reddit)</title>
+      <link>https://www.reddit.com/r/webdev/</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/golang-backend-cloud-hub/#golang-cloud-backend-hub-reddit-26-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:54:23 GMT</pubDate>
+      <description>Newly verified community added to Golang Cloud Backend Hub: Discussions on modern C++ (C++17/20/23), memory models, template metaprogramming, and graphics pipelines.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/cpp High Performance Systems (Reddit)</title>
       <link>https://www.reddit.com/r/cpp/</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/golang-backend-cloud-hub/#golang-cloud-backend-hub-discord-25-2026-12-31</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/golang-backend-cloud-hub/#golang-cloud-backend-hub-reddit-2-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 06:08:14 GMT</pubDate>
       <description>Newly verified community added to Golang Cloud Backend Hub: Discussions on Kubernetes cluster management, Helm charts, ingress controllers, service meshes, and K8s operators.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/devops Practitioners Hub (Reddit)</title>
-      <link>https://www.reddit.com/r/devops/</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/golang-backend-cloud-hub/#golang-cloud-backend-hub-reddit-1-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 07:25:21 GMT</pubDate>
-      <description>Newly verified community added to Golang Cloud Backend Hub: The center of DevOps culture, automation tooling, CI/CD pipelines, GitOps workflows, and infrastructure as code.</description>
     </item>
   </channel>
 </rss>
